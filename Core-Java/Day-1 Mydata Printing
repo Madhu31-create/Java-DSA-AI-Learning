@@ -1,0 +1,12 @@
+class Mydata{
+    public static void main(String[] args){
+        String name = "Jyothsna";
+        int Age = 25;
+        String city = "Nizampatnam";
+        String Course = "Java";
+        System.out.println("name = " + name);
+        System.out.println("Age = " + Age);
+        System.out.println("city = " + city);
+        System.out.println("Course = " + Course);
+    }
+}
