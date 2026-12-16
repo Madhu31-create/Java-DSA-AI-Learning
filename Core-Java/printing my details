@@ -1,0 +1,18 @@
+class Mydetails{
+    String Name="Jyothsna";
+    int Age=25;
+    String city="Nizampatnam";
+    double salary=25000.00;
+    boolean status=true;
+    void display(){
+        System.out.println("Name=" + Name);
+        System.out.println("Age=" + Age);
+        System.out.println("city=" + city);
+        System.out.println("Salary=" + salary);
+        System.out.println("status=" + status);
+    }
+    public static void main(String[] args){
+        Mydetails m1 = new Mydetails();
+        m1.display();
+    }
+}
